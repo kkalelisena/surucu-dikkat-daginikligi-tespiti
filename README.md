@@ -4,10 +4,6 @@ Araç içi kamera görüntülerinden sürücü davranışını sınıflandıran 
 davranışları analiz eden görüntü işleme projesi. Çalışma; sıfırdan eğitilen Basit CNN,
 MobileNetV3-Small ve ViT-B/16 modellerini aynı sürücü tabanlı test düzeninde karşılaştırır.
 
-**Hazırlayanlar:** Sena Kaleli (1220606018) ve Sema Nur Kök (1230606814)  
-**Ders:** Görüntü İşleme — Tekirdağ Namık Kemal Üniversitesi, Bilgisayar Mühendisliği  
-**Sunum tarihi:** 8 Aralık 2026
-
 ## Neden sürücü tabanlı bölme?
 
 State Farm veri setindeki aynı sürücünün görüntüleri rastgele şekilde hem eğitim hem
