@@ -1,0 +1,2 @@
+"""DİKKAT-AI kaynak kodu."""
+
