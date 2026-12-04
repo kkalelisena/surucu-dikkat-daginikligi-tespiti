@@ -52,12 +52,12 @@ sınıf farkı yetersizse sistem “Emin değil” sonucunu üretir.
 Kamera sekmesinde tek kare çekip analiz düğmesine basın. Webcam açısı eğitim alanından
 farklı olduğu için bu sonuç nicel başarı kanıtı değildir.
 
-## 6. Sunum günü önerilen akış
+## 6. Sonuçların yorumlanması
 
-1. Önce sürücü tabanlı test kümesinden önceden seçilmiş doğru bir örnek gösterin.
-2. Aynı görüntüde üç modelin sonucunu karşılaştırın.
-3. Bir harici araç içi görüntüyle “Emin değil” mekanizmasını gösterin.
-4. Canlı bağlantı sorunu için ekran kaydı veya ekran görüntülerini yedek tutun.
+- Test kümesi bölümünde gerçek sınıf, model tahmini ve güven değeri birlikte incelenir.
+- Üç modelin aynı görüntü üzerindeki çıktıları karşılaştırılabilir.
+- “Emin değil” sonucu, harici görüntü için yeterli karar kanıtı bulunmadığını belirtir.
+- Harici görüntü ve kamera sonuçları deneysel olup test kümesi başarısıyla aynı anlamda yorumlanmamalıdır.
 
 ## 7. Sık karşılaşılan sorunlar
 
