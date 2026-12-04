@@ -69,6 +69,12 @@ sürüş recall değeri %30'dur; sistemin yanlış alarm üretme riski önemli b
 
 ## Demo
 
+[![Sunum demosunu Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kkalelisena/surucu-dikkat-daginikligi-tespiti/blob/main/notebooks/04_sunum_demo.ipynb)
+
+Sunum için sadeleştirilmiş `04_sunum_demo.ipynb` dosyası yalnızca gerekli hücreleri
+içerir. Colab'da açıldıktan sonra **Çalışma zamanı > Tümünü çalıştır** seçeneğiyle
+başlatılabilir; Drive izni verildikten sonra final Gradio arayüzü otomatik açılır.
+
 Gradio tabanlı demo üç bölümden oluşur:
 
 1. **Test ve model karşılaştırması:** Eğitimde görülmeyen test sürücülerinden örnek seçer ve üç modeli karşılaştırır.
